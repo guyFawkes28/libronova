@@ -1,0 +1,87 @@
+may 05, 2026 11:04:22 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 11:04:22 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/3
+may 05, 2026 11:04:22 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/2
+may 05, 2026 11:04:34 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 11:04:34 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.NotFoundException: Usuario no encontrado
+	at com.libronova.service.UserServiceImpl.lambda$login$2(UserServiceImpl.java:39)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:39)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+
+may 05, 2026 11:04:55 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 11:05:07 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 11:05:15 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 11:06:51 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 11:06:51 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/3
+may 05, 2026 11:06:51 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/2
+may 05, 2026 11:07:07 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 11:07:24 A. M. com.libronova.controller.BookController delete
+INFORMACIÓN: HTTP DELETE /books/1
+may 05, 2026 11:07:27 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 11:07:35 A. M. com.libronova.controller.BookController delete
+INFORMACIÓN: HTTP DELETE /books/2
+may 05, 2026 11:07:37 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 11:07:42 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 11:07:48 A. M. com.libronova.controller.BookController existsByIsbn
+INFORMACIÓN: HTTP GET /books/exists?isbn=2026
+may 05, 2026 11:08:08 A. M. com.libronova.controller.BookController create
+INFORMACIÓN: HTTP POST /books
+may 05, 2026 11:08:10 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 11:08:22 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 11:08:25 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 11:08:39 A. M. com.libronova.controller.LoanController devolver
+INFORMACIÓN: HTTP PATCH /prestamos/1/devolucion
+may 05, 2026 11:08:39 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Error de operación
+com.libronova.exception.NotFoundException: Préstamo no existe
+	at com.libronova.service.LoanService.lambda$devolver$1(LoanService.java:59)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.LoanService.devolver(LoanService.java:59)
+	at com.libronova.controller.LoanController.devolver(LoanController.java:26)
+	at com.libronova.AppMain.menuPrestamos(AppMain.java:324)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:85)
+	at com.libronova.AppMain.main(AppMain.java:42)
+
+may 05, 2026 11:08:44 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 11:08:51 A. M. com.libronova.controller.MemberController delete
+INFORMACIÓN: HTTP DELETE /socios/1
+may 05, 2026 11:08:51 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Error de operación
+com.libronova.exception.NotFoundException: Socio no existe
+	at com.libronova.service.MemberService.lambda$delete$1(MemberService.java:37)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.MemberService.delete(MemberService.java:37)
+	at com.libronova.controller.MemberController.delete(MemberController.java:31)
+	at com.libronova.AppMain.menuSocios(AppMain.java:301)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:80)
+	at com.libronova.AppMain.main(AppMain.java:42)
+
+may 05, 2026 11:08:55 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 11:08:55 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 11:08:55 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios

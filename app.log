@@ -1,0 +1,600 @@
+may 05, 2026 6:57:10 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 6:57:21 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 6:57:55 A. M. com.libronova.AppMain main
+GRAVE: Fallo inicial
+java.lang.NumberFormatException: For input string: "50000a"
+	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:2054)
+	at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
+	at java.base/java.lang.Double.parseDouble(Double.java:792)
+	at com.libronova.AppMain.menuCatalogo(AppMain.java:81)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:55)
+	at com.libronova.AppMain.main(AppMain.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:13:17 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:13:17 A. M. com.libronova.AppMain main
+GRAVE: Fallo inicial
+com.libronova.exception.BusinessException: Credenciales inválidas
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:25)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:27)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:49)
+	at com.libronova.AppMain.main(AppMain.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:13:50 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:14:13 A. M. com.libronova.controller.MemberController create
+INFORMACIÓN: HTTP POST /socios
+may 05, 2026 7:14:21 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:14:29 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 7:14:44 A. M. com.libronova.controller.LoanController prestar
+INFORMACIÓN: HTTP POST /prestamos
+may 05, 2026 7:14:44 A. M. com.libronova.AppMain main
+GRAVE: Fallo inicial
+com.libronova.exception.NotFoundException: Libro no existe
+	at com.libronova.service.LoanService.lambda$prestar$0(LoanService.java:32)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.LoanService.prestar(LoanService.java:32)
+	at com.libronova.controller.LoanController.prestar(LoanController.java:21)
+	at com.libronova.AppMain.menuPrestamos(AppMain.java:126)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:58)
+	at com.libronova.AppMain.main(AppMain.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:15:05 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:15:09 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:15:19 A. M. com.libronova.AppMain main
+GRAVE: Fallo inicial
+java.lang.NumberFormatException: For input string: ""
+	at java.base/java.lang.NumberFormatException.forInputString(NumberFormatException.java:67)
+	at java.base/java.lang.Long.parseLong(Long.java:719)
+	at java.base/java.lang.Long.parseLong(Long.java:832)
+	at com.libronova.AppMain.menuPrestamos(AppMain.java:129)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:58)
+	at com.libronova.AppMain.main(AppMain.java:39)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:28:00 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:30:11 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:30:20 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:30:34 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:30:45 A. M. com.libronova.controller.LoanController prestar
+INFORMACIÓN: HTTP POST /prestamos
+may 05, 2026 7:30:46 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Error de operación
+com.libronova.exception.NotFoundException: Libro no existe
+	at com.libronova.service.LoanService.lambda$prestar$0(LoanService.java:32)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.LoanService.prestar(LoanService.java:32)
+	at com.libronova.controller.LoanController.prestar(LoanController.java:21)
+	at com.libronova.AppMain.menuPrestamos(AppMain.java:288)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:70)
+	at com.libronova.AppMain.main(AppMain.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:30:51 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:30:51 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 7:30:51 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:31:26 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:31:33 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:00 A. M. com.libronova.controller.BookController create
+INFORMACIÓN: HTTP POST /books
+may 05, 2026 7:32:02 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:05 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:15 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:23 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:38 A. M. com.libronova.controller.BookController update
+INFORMACIÓN: HTTP PATCH /books/1
+may 05, 2026 7:32:41 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:51 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:51 A. M. com.libronova.controller.BookController update
+INFORMACIÓN: HTTP PATCH /books/1
+may 05, 2026 7:32:54 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:58 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:32:58 A. M. com.libronova.controller.BookController update
+INFORMACIÓN: HTTP PATCH /books/1
+may 05, 2026 7:33:04 A. M. com.libronova.controller.BookController filterByAutor
+INFORMACIÓN: HTTP GET /books?autor=a
+may 05, 2026 7:33:09 A. M. com.libronova.controller.BookController filterByAutor
+INFORMACIÓN: HTTP GET /books?autor=b
+may 05, 2026 7:33:14 A. M. com.libronova.controller.BookController filterByCategoria
+INFORMACIÓN: HTTP GET /books?categoria=a
+may 05, 2026 7:33:20 A. M. com.libronova.controller.BookController filterByCategoria
+INFORMACIÓN: HTTP GET /books?categoria=a
+may 05, 2026 7:33:33 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:33:47 A. M. com.libronova.controller.MemberController update
+INFORMACIÓN: HTTP PATCH /socios/1
+may 05, 2026 7:33:47 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Error de operación
+org.postgresql.util.PSQLException: ERROR: new row for relation "socios" violates check constraint "socios_estado_check"
+  Detail: Failing row contains (1, juan, 3, a, a, A, 2026-05-05 07:14:13.855585).
+	at org.postgresql.core.v3.QueryExecutorImpl.receiveErrorResponse(QueryExecutorImpl.java:2733)
+	at org.postgresql.core.v3.QueryExecutorImpl.processResults(QueryExecutorImpl.java:2420)
+	at org.postgresql.core.v3.QueryExecutorImpl.execute(QueryExecutorImpl.java:372)
+	at org.postgresql.jdbc.PgStatement.executeInternal(PgStatement.java:517)
+	at org.postgresql.jdbc.PgStatement.execute(PgStatement.java:434)
+	at org.postgresql.jdbc.PgPreparedStatement.executeWithFlags(PgPreparedStatement.java:194)
+	at org.postgresql.jdbc.PgPreparedStatement.executeUpdate(PgPreparedStatement.java:155)
+	at com.libronova.dao.jdbc.JdbcMemberDao.update(JdbcMemberDao.java:59)
+	at com.libronova.service.MemberService.update(MemberService.java:30)
+	at com.libronova.controller.MemberController.update(MemberController.java:26)
+	at com.libronova.AppMain.menuSocios(AppMain.java:265)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:65)
+	at com.libronova.AppMain.main(AppMain.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:34:10 A. M. com.libronova.controller.MemberController update
+INFORMACIÓN: HTTP PATCH /socios/1
+may 05, 2026 7:34:13 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:34:20 A. M. com.libronova.controller.MemberController delete
+INFORMACIÓN: HTTP DELETE /socios/1
+may 05, 2026 7:34:22 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:34:32 A. M. com.libronova.controller.MemberController create
+INFORMACIÓN: HTTP POST /socios
+may 05, 2026 7:34:37 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:34:58 A. M. com.libronova.controller.LoanController prestar
+INFORMACIÓN: HTTP POST /prestamos
+may 05, 2026 7:34:58 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Error de operación
+com.libronova.exception.NotFoundException: Socio no existe
+	at com.libronova.service.LoanService.lambda$prestar$1(LoanService.java:33)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.LoanService.prestar(LoanService.java:33)
+	at com.libronova.controller.LoanController.prestar(LoanController.java:21)
+	at com.libronova.AppMain.menuPrestamos(AppMain.java:288)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:70)
+	at com.libronova.AppMain.main(AppMain.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:35:13 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:35:13 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 7:35:13 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:42:29 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:42:36 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:42:54 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:43:12 A. M. com.libronova.controller.LoanController prestar
+INFORMACIÓN: HTTP POST /prestamos
+may 05, 2026 7:43:17 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 7:43:28 A. M. com.libronova.controller.LoanController devolver
+INFORMACIÓN: HTTP PATCH /prestamos/1/devolucion
+may 05, 2026 7:48:35 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:48:49 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:48:49 A. M. com.libronova.AppMain main
+GRAVE: Fallo inicial
+com.libronova.exception.NotFoundException: Usuario no encontrado
+	at com.libronova.service.UserServiceImpl.lambda$login$2(UserServiceImpl.java:39)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:39)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:52)
+	at com.libronova.AppMain.main(AppMain.java:40)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 7:49:06 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:49:13 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 7:49:22 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 7:57:26 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 7:57:41 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 7:57:53 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:58:03 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 7:58:21 A. M. com.libronova.controller.BookController create
+INFORMACIÓN: HTTP POST /books
+may 05, 2026 7:58:21 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Error de operación
+com.libronova.exception.BusinessException: ISBN duplicado
+	at com.libronova.service.BookService.create(BookService.java:18)
+	at com.libronova.controller.BookController.create(BookController.java:19)
+	at com.libronova.AppMain.menuCatalogo(AppMain.java:140)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:79)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 8:00:42 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 8:00:56 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 8:14:47 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 8:15:13 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 8:15:46 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 8:16:00 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 8:16:41 A. M. com.libronova.controller.BookController update
+INFORMACIÓN: HTTP PATCH /books/1
+may 05, 2026 8:16:43 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 8:19:56 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 8:20:09 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 8:20:25 A. M. com.libronova.controller.BookController existsByIsbn
+INFORMACIÓN: HTTP GET /books/exists?isbn=2026
+may 05, 2026 8:20:30 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 8:20:39 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 8:20:39 A. M. com.libronova.controller.BookController update
+INFORMACIÓN: HTTP PATCH /books/1
+may 05, 2026 8:20:41 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 8:20:52 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 8:21:00 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 8:21:09 A. M. com.libronova.controller.BookController existsByIsbn
+INFORMACIÓN: HTTP GET /books/exists?isbn=2027
+may 05, 2026 8:21:55 A. M. com.libronova.controller.BookController create
+INFORMACIÓN: HTTP POST /books
+may 05, 2026 8:21:58 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:38:41 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:38:59 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:39:08 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:39:18 A. M. com.libronova.controller.BookController filterByAutor
+INFORMACIÓN: HTTP GET /books?autor=nicolas
+may 05, 2026 9:39:25 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:39:46 A. M. com.libronova.controller.BookController filterByAutor
+INFORMACIÓN: HTTP GET /books?autor=nicolas maquiavelo
+may 05, 2026 9:39:58 A. M. com.libronova.controller.BookController filterByCategoria
+INFORMACIÓN: HTTP GET /books?categoria=filosofia
+may 05, 2026 9:40:08 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 9:40:15 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 9:40:28 A. M. com.libronova.controller.MemberController create
+INFORMACIÓN: HTTP POST /socios
+may 05, 2026 9:40:30 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 9:41:18 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:41:44 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/1
+may 05, 2026 9:41:47 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:41:56 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:42:14 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/1
+may 05, 2026 9:42:16 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:42:42 A. M. com.libronova.controller.LoanController prestar
+INFORMACIÓN: HTTP POST /prestamos
+may 05, 2026 9:42:46 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 9:43:05 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:43:34 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:43:45 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:44:02 A. M. com.libronova.controller.BookController update
+INFORMACIÓN: HTTP PATCH /books/1
+may 05, 2026 9:44:02 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Error de operación
+com.libronova.exception.BusinessException: Precio referencia debe ser mayor que 0
+	at com.libronova.service.BookService.validateBookData(BookService.java:44)
+	at com.libronova.service.BookService.update(BookService.java:25)
+	at com.libronova.controller.BookController.update(BookController.java:24)
+	at com.libronova.AppMain.menuCatalogo(AppMain.java:185)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:79)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:44:06 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:51:50 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:51:59 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:51:59 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.NotFoundException: Usuario no encontrado
+	at com.libronova.service.UserServiceImpl.lambda$login$2(UserServiceImpl.java:39)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:39)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:52:08 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:52:08 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.BusinessException: Credenciales inválidas
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:40)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:52:33 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:52:48 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:52:48 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.NotFoundException: Usuario no encontrado
+	at com.libronova.service.UserServiceImpl.lambda$login$2(UserServiceImpl.java:39)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:39)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:53:00 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:53:00 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.NotFoundException: Usuario no encontrado
+	at com.libronova.service.UserServiceImpl.lambda$login$2(UserServiceImpl.java:39)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:39)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:54:12 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:54:12 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/1
+may 05, 2026 9:54:12 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/2
+may 05, 2026 9:54:20 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:54:20 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.NotFoundException: Usuario no encontrado
+	at com.libronova.service.UserServiceImpl.lambda$login$2(UserServiceImpl.java:39)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:39)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:54:33 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:54:33 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.NotFoundException: Usuario no encontrado
+	at com.libronova.service.UserServiceImpl.lambda$login$2(UserServiceImpl.java:39)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:39)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:54:43 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:54:49 A. M. com.libronova.controller.MemberController list
+INFORMACIÓN: HTTP GET /socios
+may 05, 2026 9:54:55 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 9:55:02 A. M. com.libronova.controller.LoanController devolver
+INFORMACIÓN: HTTP PATCH /prestamos/2/devolucion
+may 05, 2026 9:55:05 A. M. com.libronova.controller.LoanController vencidos
+INFORMACIÓN: HTTP GET /prestamos/vencidos
+may 05, 2026 9:55:59 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:56:00 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/1
+may 05, 2026 9:56:00 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/2
+may 05, 2026 9:56:10 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:56:10 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.BusinessException: Credenciales inválidas
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:40)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:56:18 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:56:18 A. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.BusinessException: Credenciales inválidas
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:40)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.executeMainMethod(AbstractExecJavaBase.java:402)
+	at org.codehaus.mojo.exec.ExecJavaMojo.executeMainMethod(ExecJavaMojo.java:142)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.doExecClassLoader(AbstractExecJavaBase.java:377)
+	at org.codehaus.mojo.exec.AbstractExecJavaBase.lambda$execute$0(AbstractExecJavaBase.java:287)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+may 05, 2026 9:57:59 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:57:59 A. M. com.libronova.controller.UserController delete
+INFORMACIÓN: HTTP DELETE /users/1
+may 05, 2026 9:57:59 A. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 9:57:59 A. M. com.libronova.controller.UserController create
+INFORMACIÓN: HTTP POST /users
+may 05, 2026 9:57:59 A. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/2
+may 05, 2026 9:58:11 A. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 9:58:19 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:58:30 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:58:35 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:58:45 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
+may 05, 2026 9:58:45 A. M. com.libronova.controller.BookController update
+INFORMACIÓN: HTTP PATCH /books/1
+may 05, 2026 9:58:48 A. M. com.libronova.controller.BookController list
+INFORMACIÓN: HTTP GET /books
