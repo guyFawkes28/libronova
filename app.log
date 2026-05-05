@@ -598,3 +598,20 @@ may 05, 2026 9:58:45 A. M. com.libronova.controller.BookController update
 INFORMACIÓN: HTTP PATCH /books/1
 may 05, 2026 9:58:48 A. M. com.libronova.controller.BookController list
 INFORMACIÓN: HTTP GET /books
+may 05, 2026 12:11:51 P. M. com.libronova.controller.UserController list
+INFORMACIÓN: HTTP GET /users
+may 05, 2026 12:11:52 P. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/3
+may 05, 2026 12:11:52 P. M. com.libronova.controller.UserController update
+INFORMACIÓN: HTTP PATCH /users/2
+may 05, 2026 12:12:19 P. M. com.libronova.controller.UserController login
+INFORMACIÓN: HTTP POST /auth/login
+may 05, 2026 12:12:19 P. M. com.libronova.AppMain loginAndMenu
+ADVERTENCIA: Login inválido
+com.libronova.exception.BusinessException: Credenciales inválidas
+	at com.libronova.service.UserServiceImpl.login(UserServiceImpl.java:40)
+	at com.libronova.service.UserCreateDefaultsDecorator.login(UserCreateDefaultsDecorator.java:37)
+	at com.libronova.controller.UserController.login(UserController.java:19)
+	at com.libronova.AppMain.loginAndMenu(AppMain.java:57)
+	at com.libronova.AppMain.main(AppMain.java:42)
+
